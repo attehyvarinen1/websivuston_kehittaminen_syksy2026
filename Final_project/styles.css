@@ -1,0 +1,413 @@
+/* Asetuksia */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f1f3ee;
+    color: #26352b;
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.25;
+}
+
+.home-hero h1 {
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    margin-bottom: 15px;
+    line-height: 1.25;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+}
+
+/* Navigaatio */
+
+.custom-navbar {
+    background-color: #173d2c;
+    padding: 14px 0;
+}
+
+.logo {
+    color: #ffffff !important;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span,
+.footer-logo span {
+    color: #d6b778;
+}
+
+.custom-navbar .nav-link {
+    color: #ffffff;
+    padding: 10px 15px;
+    transition: color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #e2c68e;
+}
+
+/* Sivun headerit */
+
+.page-header {
+    background-color: #173d2c;
+    color: #ffffff;
+    padding: clamp(55px, 8vw, 90px) 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    color: #e1e9e2;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Hero */
+
+.home-hero {
+    min-height: 390px;
+    padding: 70px 0;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    background:
+        linear-gradient(rgba(15, 40, 27, 0.65),
+        rgba(15, 40, 27, 0.65)),
+        url("https://images.unsplash.com/photo-1500930287596-c1ecaa3737a0?w=1600")
+        center / cover no-repeat;
+}
+
+.home-hero h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    max-width: 700px;
+}
+
+.home-hero p {
+    font-size: 17px;
+    max-width: 550px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #d6b778;
+    color: #173d2c;
+    padding: 11px 22px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.main-button:hover {
+    background-color: #ffffff;
+    color: #173d2c;
+}
+
+/* Sisältö osiot */
+
+.content-section {
+    padding: 65px 0;
+}
+
+.section-title {
+    color: #173d2c;
+    font-size: clamp(26px, 4vw, 34px);
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    max-width: 650px;
+    color: #59645b;
+    margin-bottom: 30px;
+}
+
+/* Sisältökortit */
+
+.content-card {
+    height: 100%;
+    background-color: #ffffff;
+    border: 1px solid #dfe4dc;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.content-card:hover {
+    transform: translateY(-4px);
+}
+
+.content-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    font-size: 22px;
+    color: #173d2c;
+}
+
+.card-content p {
+    color: #59645b;
+}
+
+/* Kaksi-palstainen kuva ja teksti */
+
+.image-text {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    align-items: center;
+}
+
+.image-text img {
+    width: 100%;
+    border-radius: 6px;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Info boxit */
+
+.info-box {
+    background-color: #e4e9e1;
+    padding: 22px;
+    border-radius: 3px;
+    border-left: 4px solid #bd9d5d;
+}
+
+/* Score -osio */
+
+.score-list {
+   background-color: #ffffff;
+    border-radius: 6px;
+    border: 1px solid #dfe4dc;
+}
+
+.score-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 22px;
+    border-bottom: 1px solid #e1e5de;
+}
+
+.score-item:last-child {
+    border-bottom: none;
+}
+
+.score-item h3 {
+    font-size: 19px;
+    margin-bottom: 3px;
+}
+
+.score-item p {
+    color: #59645b;
+    margin-bottom: 0;
+}
+
+.score-number {
+    font-size: 23px;
+    font-weight: bold;
+    color: #173d2c;
+}
+
+/* Footeri */
+
+.site-footer {
+    background-color: #173d2c;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.site-footer p {
+    color: #e1e9e2;
+    margin: 7px 0 0;
+    font-size: 13px;
+}
+
+/* Responsiivinen design */
+
+@media (max-width: 767px) {
+
+    .custom-navbar {
+        padding: 10px 0;
+    }
+
+    .custom-navbar .nav-link {
+        padding: 10px 0;
+    }
+
+    .home-hero {
+        min-height: 350px;
+        padding: 60px 0;
+    }
+
+    .content-section {
+        padding: 45px 0;
+    }
+
+    .image-text {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .image-text img {
+        height: 230px;
+    }
+
+    .content-card img {
+        height: 190px;
+    }
+}
+
+/* Pienemmät näytöt */
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .score-item {
+        padding: 15px;
+    }
+
+}
+
+/* Pidä sectionin sisältö oikealla tavalla */
+.content-section > .container {
+    width: min(1100px, 90%);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Sivun headereille enemmän tilaa yläreunaan */
+.page-header {
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+/* Kuvat displayataan oikein */
+.content-card img,
+.image-text img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Spacingin vähennys content-sectionien välillä */
+.content-section + .content-section {
+    padding-top: 20px;
+}
+
+/* Parannellut sisältö-kortit */
+.content-card {
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.content-card img {
+    transition: transform 0.3s ease;
+}
+
+.content-card:hover img {
+    transform: scale(1.03);
+}
+
+/* Ulkonäön parantelut */
+
+.section-title {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background-color: #d6b778;
+    margin-top: 10px;
+}
+
+.custom-navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.custom-navbar .nav-link {
+    transition: color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #d6b778;
+}
+
+.main-button {
+    transition: all 0.25s ease;
+}
+
+.main-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.image-text img,
+.golf-intro-image {
+    border-radius: 10px;
+}
